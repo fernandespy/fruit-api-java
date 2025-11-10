@@ -1,0 +1,14 @@
+com\example\fruitapi\config\OpenApiConfig.class
+com\example\fruitapi\controller\AuthController.class
+com\example\fruitapi\model\User$UserBuilder.class
+com\example\fruitapi\config\SecurityConfig.class
+com\example\fruitapi\repository\FruitRepository.class
+com\example\fruitapi\FruitApiApplication.class
+com\example\fruitapi\security\JwtService.class
+com\example\fruitapi\security\JwtAuthFilter.class
+com\example\fruitapi\model\User.class
+com\example\fruitapi\scheduler\FruitScheduler.class
+com\example\fruitapi\crawler\FruitCrawler.class
+com\example\fruitapi\model\Fruit.class
+com\example\fruitapi\controller\FruitController.class
+com\example\fruitapi\repository\UserRepository.class

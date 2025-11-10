@@ -1,0 +1,13 @@
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\config\OpenApiConfig.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\config\SecurityConfig.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\controller\AuthController.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\controller\FruitController.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\crawler\FruitCrawler.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\FruitApiApplication.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\model\Fruit.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\model\User.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\repository\FruitRepository.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\repository\UserRepository.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\scheduler\FruitScheduler.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\security\JwtAuthFilter.java
+C:\Users\Fernandes\Documents\Projetos\fruit-api-java\src\main\java\com\example\fruitapi\security\JwtService.java
